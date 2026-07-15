@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laura Rojas | Life Sciences, Healthcare &amp; Biomedical Engineering</title>
+  <meta name="description" content="Laura Rojas is a Boston University Biomedical Engineering senior with experience in engineering operations, quantitative analysis, healthcare, leadership, and client-facing communication." />
+
+  <!-- ============================================================
+       GOOGLE FONTS
+       Fraunces = headings, Karla = body text.
+       You don't need to change this unless you want different fonts.
+       ============================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       1. NAVIGATION BAR
+       Kept short on purpose. Skills and Beyond Engineering are
+       still on the page, just reachable by scrolling rather than
+       from the nav bar.
+       ============================================================ -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Laura Rojas</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Selected Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       2. HERO SECTION
+       ============================================================ -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-eyebrow-line" aria-hidden="true"></span>
+        <h1>Laura Rojas</h1>
+        <p class="hero-headline">Engineering is most meaningful to me when it helps people understand and access better healthcare.</p>
+        <p class="hero-subtitle">Biomedical Engineering, Boston University | Life Sciences &amp; Healthcare Innovation</p>
+
+        <!-- EDIT THIS PARAGRAPH to change your hero introduction -->
+        <p>I'm a senior Biomedical Engineering student at Boston University, with experience spanning healthcare, engineering operations, research, and public-facing leadership. I like being the person who can learn an unfamiliar system quickly and then explain it clearly, turning complicated information into decisions people can actually act on.</p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="documents/Laura-Rojas-Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="hero-photo-frame">
+          <img src="images/laura-headshot.jpg" alt="Professional headshot of Laura Rojas, Biomedical Engineering student at Boston University" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. ABOUT ME SECTION
+       ============================================================ -->
+  <section id="about" class="section-cream">
+    <div class="container">
+      <h2 class="section-heading" style="text-align:center;">About Me</h2>
+
+      <div class="about-inner">
+        <div class="about-card">
+          <p>I grew up moving between systems I had to figure out on my own, first as a teenager who moved from Peru to the U.S. without my parents to pursue better educational opportunities, and later across labs, hospitals, and engineering teams that each spoke a different technical language. Looking back, I think I became the person I needed at 14, someone who helps others navigate unfamiliar systems with more clarity and support. That's part of why accessibility matters so much to me: I know what it feels like to navigate something complicated without a clear guide, and I've built a habit of being that guide for other people, whether that's walking a prospective student through the college process, helping a patient understand their care, or making an engineering analysis legible to someone without a technical background.</p>
+          <p>I'm drawn to problems that sit at the intersection of healthcare, technology, and people, where good analysis only matters if it's communicated clearly enough to change a decision. I do my best work on teams that value both rigor and warmth, and I like seeing a technical idea become something someone can actually use. Long term, I want to keep working at that intersection and grow into roles that let me do it at a larger scale.</p>
+        </div>
+        <p class="about-education"><strong>Education:</strong> B.S. Biomedical Engineering, Technology Innovation Concentration &mdash; Boston University, Class of 2027</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. FEATURED PROJECTS SECTION
+       Three main case studies, each following: Challenge (in the
+       image row) → Analysis and Approach → My Contributions →
+       Outcome → Skills or Tools. One smaller card below for a
+       secondary project. Copy the pattern if you add another.
+       ============================================================ -->
+  <section id="projects" class="section-blush">
+    <div class="container">
+      <span class="eyebrow">What I've Built</span>
+      <h2 class="section-heading" style="text-align:center;">Selected Projects</h2>
+      <p class="section-intro">How I approach problems: understand the need, work through the engineering, land on something people can use.</p>
+
+      <!-- ========== PROJECT 1: COLD-STORAGE FACILITY DESIGN & ENGINEERING ========== -->
+      <article class="project-card">
+        <div class="project-header">
+          <span class="project-team-tag">Internship Project | Friopacking</span>
+          <h3 class="project-title">Cold-Storage Facility Design &amp; Engineering</h3>
+        </div>
+
+        <div class="project-hero-row">
+          <img
+            src="images/friopacking/friopacking-cold-storage-isometric.jpg"
+            alt="3D isometric rendering of the cold-storage facility interior, showing two-level racking, cold tunnels, and dispatch area, with client-identifying details removed"
+            class="project-main-image"
+          />
+          <div class="project-quickfacts">
+            <h4>Challenge</h4>
+            <p>Friopacking needed an efficient Phase 1 layout for a new agricultural cold-storage facility that balanced workflow, refrigeration performance, and future expansion.</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-subsection">
+            <h4>Analysis and Approach</h4>
+            <p>Starting from an existing facility master plan, I refined the Phase 1 AutoCAD layout to reflect the site's operational and refrigeration requirements, then applied thermodynamic principles to analyze thermal loads across five cold-storage environments and support equipment selection. A colleague on the architecture team used my layout to build an initial 3D model, which I later refined and enhanced select visuals on using AI tools, while I completed the engineering estimates in the company's existing Excel workbooks.</p>
+          </div>
+
+          <div class="project-subsection">
+            <h4>My Contributions</h4>
+            <ul>
+              <li>Refined the Phase 1 AutoCAD layout from an existing facility master plan, approved by my supervisor for the internal exercise</li>
+              <li>Analyzed thermal requirements across five cold-storage environments to support equipment selection and piping calculations</li>
+              <li>Completed project-specific engineering estimates using the company's existing Excel workbooks</li>
+              <li>Refined an initial 3D model built by a colleague, enhancing selected visuals for presentation</li>
+              <li>Presented the work internally to support budgeting and decision-making</li>
+            </ul>
+          </div>
+
+          <div class="project-subsection">
+            <h4>Outcome</h4>
+            <div class="project-note">Produced an internally approved Phase 1 facility concept that supported 3D visualization, refrigeration analysis, project estimating, and internal decision-making.</div>
+          </div>
+
+          <p style="font-size:0.85rem; color:#6a6a6a; font-style:italic; margin:14px 0;">Initial 3D model created by a Friopacking architecture team member using my AutoCAD layout; I later refined the model and enhanced selected visuals for presentation.</p>
+
+          <div class="project-subsection">
+            <h4>Skills &amp; Tools</h4>
+            <div class="tag-list">
+              <span class="tag-chip">AutoCAD</span>
+              <span class="tag-chip">Thermodynamics</span>
+              <span class="tag-chip">Excel</span>
+              <span class="tag-chip">Engineering Analysis</span>
+              <span class="tag-chip">Cross-Functional Collaboration</span>
+            </div>
+          </div>
+
+          <!--
+            All images below are cropped from Friopacking's own capability
+            presentation. The client's name and logo have been left out
+            entirely. Please do a final visual check yourself before this
+            goes live, since only you can fully confirm nothing in the
+            renders themselves is identifying.
+          -->
+          <div class="project-gallery">
+            <figure>
+              <img src="images/friopacking/friopacking-master-plan.jpg" alt="Existing site master plan showing the facility footprint and marked areas for future expansion" />
+              <figcaption>1. Existing master plan</figcaption>
+            </figure>
+            <figure>
+              <img src="images/friopacking/friopacking-layout-primera-etapa.jpg" alt="Refined AutoCAD facility layout showing raw material receiving, process room, cold tunnels, finished product chamber, and dispatch zones" />
+              <figcaption>2. Refined AutoCAD layout</figcaption>
+            </figure>
+            <figure>
+              <img src="images/friopacking/friopacking-exterior-isometric.jpg" alt="3D exterior isometric render of the cold-storage facility" />
+              <figcaption>3. 3D visualization</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========== PROJECT 2: TRUSS DESIGN ========== -->
+      <article class="project-card">
+        <div class="project-header">
+          <span class="project-team-tag">Team Project | 3 members</span>
+          <h3 class="project-title">Cost-Benefit and Risk Analysis of Competing Truss Designs</h3>
+        </div>
+
+        <div class="project-hero-row">
+          <img
+            src="images/truss/truss-design.png"
+            alt="Labeled sketch of the final truss design showing all seven joints, eleven members marked as tension or compression, and the critical member highlighted in yellow"
+            class="project-main-image"
+          />
+          <div class="project-quickfacts">
+            <h4>Challenge</h4>
+            <p>Which of two candidate acrylic truss designs would carry the most load per dollar spent, while staying within a safe margin against buckling failure?</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-subsection">
+            <h4>Analysis and Approach</h4>
+            <p>Working with a three-person team, I used MATLAB and the method of joints to calculate internal member forces and theoretical failure loads for both designs, then applied an uncertainty margin to account for material variability. We compared both designs on a load-to-cost basis and identified the critical member to confirm it stayed safely within its buckling strength.</p>
+          </div>
+
+          <div class="project-subsection">
+            <h4>My Contributions</h4>
+            <ul>
+              <li>Built MATLAB models to calculate internal forces and predicted failure loads</li>
+              <li>Compared two truss designs on load capacity, cost, and buckling risk</li>
+              <li>Applied uncertainty analysis to account for material and construction variability</li>
+              <li>Contributed to the final design recommendation and written report</li>
+            </ul>
+          </div>
+
+          <div class="project-subsection">
+            <h4>Outcome</h4>
+            <div class="project-note"><strong>Recommended the original design</strong> after finding the marginal cost difference between alternatives didn't justify a change: 36.1 ± 1.36 oz max load, $184 cost, 0.196 oz/$ load-to-cost ratio, critical member safely within its buckling strength.</div>
+          </div>
+
+          <p class="project-note">This reflects the analytical design and decision process. I don't have a photo of the completed physical truss.</p>
+
+          <div class="project-subsection">
+            <h4>Skills &amp; Tools</h4>
+            <div class="tag-list">
+              <span class="tag-chip">MATLAB</span>
+              <span class="tag-chip">Structural Analysis</span>
+              <span class="tag-chip">Uncertainty Modeling</span>
+              <span class="tag-chip">Cost-Benefit Comparison</span>
+            </div>
+          </div>
+
+          <div class="project-gallery">
+            <figure>
+              <img src="images/truss/truss-analysis.png" alt="Table listing each of the eleven truss members with length, tension or compression, buckling strength, and force magnitude" />
+              <figcaption>Member force &amp; buckling analysis</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========== PROJECT 3: THE DESKINATOR ========== -->
+      <article class="project-card">
+        <div class="project-header">
+          <span class="project-team-tag">Team Project | 4 members</span>
+          <h3 class="project-title">The Deskinator – Autonomous Desk-Cleaning Robot</h3>
+        </div>
+
+        <div class="project-hero-row">
+          <img
+            src="images/deskinator/deskinator-closeup.jpeg"
+            alt="Close-up photo of the completed Deskinator robot on a desk, showing the fan housing, red vacuum nozzle, and exposed wiring with sensor lights lit up green"
+            class="project-main-image"
+          />
+          <div class="project-quickfacts">
+            <h4>Challenge</h4>
+            <p>Could a four-person team build a low-cost robot that autonomously navigates a desk, avoids edges, and collects debris within a two-minute cycle?</p>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-subsection">
+            <h4>Analysis and Approach</h4>
+            <p>We defined success metrics up front (navigation reliability, edge avoidance, debris collected) and tested each subsystem against them before integrating the final build. When early testing showed the original motors and fan underperformed, we compared alternatives and switched components based on test data rather than assumptions.</p>
+          </div>
+
+          <div class="project-subsection">
+            <h4>My Contributions</h4>
+            <ul>
+              <li>Manufacturing, assembly, and housing fabrication</li>
+              <li>Soldering, laser cutting, and mechanical testing</li>
+              <li>Assisted with motor testing and nozzle iteration</li>
+              <li>Helped coordinate team responsibilities and timelines</li>
+            </ul>
+          </div>
+
+          <div class="project-subsection">
+            <h4>Outcome</h4>
+            <div class="project-note">The robot achieved autonomous navigation and edge avoidance, but collected only <strong>24% of test debris against a 50% goal</strong>. I identified gaps in the testing process and recommended controlled testing of nozzle geometry and motor speed as next steps.</div>
+          </div>
+
+          <div class="project-subsection">
+            <h4>Skills &amp; Tools</h4>
+            <div class="tag-list">
+              <span class="tag-chip">Arduino</span>
+              <span class="tag-chip">Sensor Integration</span>
+              <span class="tag-chip">CAD &amp; Fabrication</span>
+              <span class="tag-chip">Iterative Testing</span>
+            </div>
+          </div>
+
+          <div class="project-gallery">
+            <figure>
+              <img src="images/deskinator/deskinator-team-photo.jpg" alt="The four-person team standing together with the finished Deskinator robot at a class presentation" />
+              <figcaption>The team, presenting the finished robot</figcaption>
+            </figure>
+            <figure>
+              <img src="images/deskinator/deskinator-vacuum-testing.jpg" alt="Pie chart showing the percentage of test debris successfully vacuumed versus remaining" />
+              <figcaption>Vacuum suction results</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ========== ADDITIONAL TECHNICAL PROJECT (compact card) ========== -->
+      <div class="mini-project-card">
+        <img src="images/temperature-monitor/temperature-monitor-final.jpg" alt="Photo of the finished Arduino temperature monitor, closed, with the LCD screen lit up showing a live temperature reading" class="mini-project-thumb" />
+        <div class="mini-project-content">
+          <h3>Arduino Room Temperature Monitor</h3>
+          <p>Individual project. Designed, built, and tested a compact device with LCD display and threshold alerts, achieving approximately ±2–3°F accuracy against a commercial thermometer.</p>
+          <div class="tag-list">
+            <span class="tag-chip">Arduino</span>
+            <span class="tag-chip">Onshape</span>
+            <span class="tag-chip">Tinkercad</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. EXPERIENCE SECTION
+       ============================================================ -->
+  <section id="experience" class="section-cream">
+    <div class="container">
+      <span class="eyebrow">Where I've Worked</span>
+      <h2 class="section-heading" style="text-align:center;">Experience</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3 class="timeline-role">Engineering and Operations Intern</h3>
+          <span class="timeline-org">Friopacking | Lima, Peru</span>
+          <span class="timeline-date">May 2026 – Present</span>
+          <ul>
+            <li>Analyzed thermal loads across five cold-storage environments, supporting equipment selection, piping calculations, and budgeting</li>
+            <li>Co-developed market-entry recommendations for Friopacking's Colombia expansion during a cross-functional strategy workshop</li>
+          </ul>
+          <p class="confidentiality-note">Client names, internal drawings, calculations, budgets, and company documents are excluded to protect confidential information.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3 class="timeline-role">Student Admissions Representative</h3>
+          <span class="timeline-org">Boston University Admissions</span>
+          <span class="timeline-date">Oct 2023 – Present</span>
+          <ul>
+            <li>Led 100+ independent campus tours and co-presented 60+ admissions sessions to audiences of up to 140 prospective students and families</li>
+            <li>Represent Boston University alongside admissions leadership, translating university resources and the student experience into clear, engaging guidance for diverse audiences</li>
+            <li>Support programming serving 30,000+ annual visitors, staying calm through sensitive questions, disengaged groups, and unexpected situations while creating a welcoming first impression</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <h3 class="timeline-role">Site Manager</h3>
+          <span class="timeline-org">TechKnowHow | Bay Area, CA</span>
+          <span class="timeline-date">Jun 2024 – Aug 2024</span>
+          <ul>
+            <li>Managed robotics and coding camps for 80+ students and supervised a 10-person instructor team</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <h3 class="timeline-role">Medical Office Intern</h3>
+          <span class="timeline-org">Dr. Capaldini Internal Medicine | San Francisco, CA</span>
+          <span class="timeline-date">Sep 2021 – May 2022</span>
+          <ul>
+            <li>Supported scheduling, charting, and lab coordination for 50+ patients weekly</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <h3 class="timeline-role">Certified Nursing Assistant (CNA)</h3>
+          <span class="timeline-org">University of San Francisco | San Francisco Campus for Jewish Living</span>
+          <span class="timeline-date">Jun 2022 – Jul 2022</span>
+          <ul>
+            <li>Completed 160 hours of theory and hands-on clinical training, providing direct resident care including mobility, vital signs, and daily living support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. LEADERSHIP SECTION
+       ============================================================ -->
+  <section id="leadership" class="section-sage">
+    <div class="container">
+      <h2 class="section-heading" style="text-align:center;">Leadership</h2>
+
+      <div class="leadership-grid">
+        <div class="leadership-card">
+          <h3>Incoming VP of Standards, beginning Fall 2026</h3>
+          <span class="leadership-org">BU Kappa Theta Pi Professional Technology Fraternity</span>
+          <p>Elected to help lead accountability and standards for an 80+ member chapter starting Fall 2026.</p>
+        </div>
+
+        <div class="leadership-card">
+          <h3>Member</h3>
+          <span class="leadership-org">Admissions Student Diversity Board</span>
+          <p>Help plan Multicultural Weekend, connecting admitted students from underrepresented backgrounds with mentors and community.</p>
+        </div>
+
+        <div class="leadership-card">
+          <h3>Events Coordinator</h3>
+          <span class="leadership-org">BU Alianza Latina</span>
+          <p>Plan large-scale cultural events that help BU's Latinx community feel seen and celebrated on campus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. SKILLS SECTION
+       Condensed to four categories, emphasizing what's relevant
+       to life sciences / healthcare strategy work.
+       ============================================================ -->
+  <section id="skills" class="section-cream">
+    <div class="container">
+      <h2 class="section-heading" style="text-align:center;">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skills-card">
+          <h3>Analysis &amp; Strategy</h3>
+          <div class="skills-tags">
+            <span>Excel Analysis</span><span>Quantitative Modeling</span>
+            <span>Secondary Research</span><span>Recommendation Development</span>
+            <span>PowerPoint Storytelling</span>
+          </div>
+        </div>
+
+        <div class="skills-card">
+          <h3>Engineering &amp; Data</h3>
+          <div class="skills-tags">
+            <span>MATLAB</span><span>Python</span><span>AutoCAD</span>
+            <span>Onshape</span><span>Arduino</span>
+          </div>
+        </div>
+
+        <div class="skills-card">
+          <h3>Healthcare &amp; Laboratory</h3>
+          <div class="skills-tags">
+            <span>Clinical Operations Exposure</span><span>Gel Electrophoresis</span>
+            <span>qPCR</span><span>Microscopy</span><span>iBright Imaging</span>
+          </div>
+          <p class="skills-note">Certified Nursing Assistant (CNA) &middot; Microsoft Office Specialist: Excel Associate (Office 2019)</p>
+        </div>
+
+        <div class="skills-card">
+          <h3>AI-Assisted Research &amp; Communication</h3>
+          <p class="skills-note" style="margin-top:0;">I use ChatGPT and Claude to structure research questions, organize source material, synthesize technical information, and accelerate document development. I verify important claims and calculations against original sources.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. BEYOND ENGINEERING SECTION
+       Kept short and visually quiet on purpose.
+       ============================================================ -->
+  <section id="beyond-engineering" class="section-cream personal-section">
+    <div class="container personal-inner">
+      <h2>Beyond Engineering</h2>
+
+      <div class="beyond-grid">
+        <div class="beyond-card">
+          <h3>Movement</h3>
+          <p>Yoga, strength training, and long walks help me recharge.</p>
+        </div>
+        <div class="beyond-card">
+          <h3>Music &amp; Community</h3>
+          <p>I love concerts and music festivals, especially sharing live music with close friends.</p>
+        </div>
+        <div class="beyond-card">
+          <h3>Everyday Creativity</h3>
+          <p>I enjoy photography, discovering new places on foot, and catching up with friends over iced coffee.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       9. RESUME SECTION
+       ============================================================ -->
+  <section id="resume" class="section-blush">
+    <div class="container resume-inner">
+      <h2 class="section-heading">Resume</h2>
+      <p>View my experience, technical skills, leadership, and education in more detail.</p>
+      <a href="documents/Laura-Rojas-Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       10. CONTACT SECTION
+       ============================================================ -->
+  <section id="contact" class="section-cream">
+    <div class="container contact-inner">
+      <h2 class="section-heading">Contact</h2>
+
+      <div class="contact-links">
+        <a href="mailto:lauraroj@bu.edu">lauraroj@bu.edu</a>
+        <a href="https://www.linkedin.com/in/laurarojbu" target="_blank" rel="noopener noreferrer">linkedin.com/in/laurarojbu</a>
+        <span class="contact-location">Boston, MA</span>
+      </div>
+
+      <p class="contact-closing">I'm always excited to connect with people working in medtech, biotech, healthcare technology, product development, operations, and innovation.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Laura Rojas. Built with HTML &amp; CSS.</p>
+  </footer>
+
+  <!-- ============================================================
+       IMAGE LIGHTBOX
+       Empty by default. script.js fills this in and shows it
+       whenever someone clicks a project image, so photos and
+       diagrams can be viewed larger. Click the backdrop, the
+       close button, or press Escape to close it.
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close enlarged image">&times;</button>
+    <img class="lightbox-image" id="lightboxImage" src="" alt="" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
